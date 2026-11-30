@@ -1,11 +1,11 @@
 {
   "app": "WetterWerk",
   "package": "de.hitzler.wetterwerk",
-  "version": "4.1",
-  "versionCode": 32,
-  "url": "https://raw.githubusercontent.com/catcar727/wetterwerk-update/main/apk/wetterwerk-4.1-release.apk",
-  "size": 2262128,
-  "sha256": "c2d48111faa7b2af648b6ca1f55b710c6c32797c819ea91aae3e6b5982ff197a",
+  "version": "4.2",
+  "versionCode": 33,
+  "url": "https://raw.githubusercontent.com/catcar727/wetterwerk-update/main/apk/wetterwerk-4.2-release.apk",
+  "size": 2266292,
+  "sha256": "a7f7ce0cf97b8bf4d7562452a0b2763ff93ad9fccd4e11334bb8b7375be32667",
   "date": "2026-11-30",
-  "notes": "WetterWerk 4.1\n- Länderflaggen als wellige Kreidestriche"
+  "notes": "WetterWerk 4.2\n- Kreide-Pfeil statt roter Stecknadel bei „In der Nähe“"
 }
