@@ -1,11 +1,11 @@
 {
   "app": "WetterWerk",
   "package": "de.hitzler.wetterwerk",
-  "version": "4.3",
-  "versionCode": 34,
-  "url": "https://raw.githubusercontent.com/catcar727/wetterwerk-update/main/apk/wetterwerk-4.3-release.apk",
+  "version": "4.4",
+  "versionCode": 35,
+  "url": "https://raw.githubusercontent.com/catcar727/wetterwerk-update/main/apk/wetterwerk-4.4-release.apk",
   "size": 2266292,
-  "sha256": "11dd11b3d1140b672bf4f98f6263afca3a9f9e3c1b9c550de5d39717a91396e2",
+  "sha256": "5d4fe5ba501d7d288710d3688e69850de1e790cb269caf02055530ae2d3c611a",
   "date": "2026-11-30",
-  "notes": "WetterWerk 4.3\n- Feedback-Fenster rückt beim Tippen nach oben und bleibt über der Tastatur sichtbar"
+  "notes": "WetterWerk 4.4\n- Feedback: Textfeld steht jetzt oben und Tippen funktioniert wieder"
 }
