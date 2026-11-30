@@ -1,11 +1,11 @@
 {
   "app": "WetterWerk",
   "package": "de.hitzler.wetterwerk",
-  "version": "3.9",
-  "versionCode": 30,
-  "url": "https://raw.githubusercontent.com/catcar727/wetterwerk-update/main/apk/wetterwerk-3.9-release.apk",
+  "version": "4.0",
+  "versionCode": 31,
+  "url": "https://raw.githubusercontent.com/catcar727/wetterwerk-update/main/apk/wetterwerk-4.0-release.apk",
   "size": 1298990,
-  "sha256": "5107a3a6ad3f0e966726eff86b2f650da0d6c490d1acde5300b2df3cf8d70aaa",
+  "sha256": "23ffa3f316f344a559ed1813f3992a83c5e46ab323d9fd9ff5cc4a9169f82b39",
   "date": "2026-11-30",
-  "notes": "WetterWerk 3.9\n- Windy-Schlüssel fest hinterlegt, nicht mehr in den Einstellungen\n- Menütext „Erweitert“ bereinigt"
+  "notes": "WetterWerk 4.0\n- Bereich heißt jetzt „Info, Hilfe & Feedback“"
 }
