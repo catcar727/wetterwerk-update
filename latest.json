@@ -1,11 +1,11 @@
 {
   "app": "WetterWerk",
   "package": "de.hitzler.wetterwerk",
-  "version": "5.0",
-  "versionCode": 41,
-  "url": "https://raw.githubusercontent.com/catcar727/wetterwerk-update/main/apk/wetterwerk-5.0-release.apk",
+  "version": "5.1",
+  "versionCode": 42,
+  "url": "https://raw.githubusercontent.com/catcar727/wetterwerk-update/main/apk/wetterwerk-5.1-release.apk",
   "size": 2807452,
-  "sha256": "aae639ccc7890dd4133c8c466441d38d4b701f6b7ed2cdc1d31fbc8285e6c84f",
+  "sha256": "5144004f0544a7a1154cc464586cf9be8161f3a8cce77fd787a1afd0b10f2bc7",
   "date": "2026-12-01",
-  "notes": "WetterWerk 5.0\n- Kleine Verbesserungen"
+  "notes": "WetterWerk 5.1\n- Kleine Verbesserungen"
 }
