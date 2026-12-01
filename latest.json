@@ -1,11 +1,11 @@
 {
   "app": "WetterWerk",
   "package": "de.hitzler.wetterwerk",
-  "version": "5.1",
-  "versionCode": 42,
-  "url": "https://raw.githubusercontent.com/catcar727/wetterwerk-update/main/apk/wetterwerk-5.1-release.apk",
-  "size": 2807452,
-  "sha256": "5144004f0544a7a1154cc464586cf9be8161f3a8cce77fd787a1afd0b10f2bc7",
+  "version": "5.2",
+  "versionCode": 43,
+  "url": "https://raw.githubusercontent.com/catcar727/wetterwerk-update/main/apk/wetterwerk-5.2-release.apk",
+  "size": 2815711,
+  "sha256": "1d04065244825e3104789021efce5286b86a1e7b69632b616b47192965e1b9df",
   "date": "2026-12-01",
-  "notes": "WetterWerk 5.1\n- Kleine Verbesserungen"
+  "notes": "WetterWerk 5.2\n- Neuer Look 997.2 mit eigenem Button in den Themen\n- Eigene Looks mit Fotos\n- Kleines Auto im Widget"
 }
