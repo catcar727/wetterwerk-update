@@ -1,11 +1,11 @@
 {
   "app": "WetterWerk",
   "package": "de.hitzler.wetterwerk",
-  "version": "4.8",
-  "versionCode": 39,
-  "url": "https://raw.githubusercontent.com/catcar727/wetterwerk-update/main/apk/wetterwerk-4.8-release.apk",
-  "size": 2270388,
-  "sha256": "05e7cb1a44ec1bc3593ec06c3ea9bd8f327a597fbfac0824463f05bbe56fc987",
+  "version": "4.9",
+  "versionCode": 40,
+  "url": "https://raw.githubusercontent.com/catcar727/wetterwerk-update/main/apk/wetterwerk-4.9-release.apk",
+  "size": 2459082,
+  "sha256": "4026348992d0c6d8183b3a117287612fc2914ace40804ba8dfada01dd435f753",
   "date": "2026-12-01",
-  "notes": "WetterWerk 4.8\n- Themen haben einen eigenen Bereich in den Einstellungen"
+  "notes": "WetterWerk 4.9\n- Kleine Verbesserungen"
 }
