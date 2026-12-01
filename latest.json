@@ -1,11 +1,11 @@
 {
   "app": "WetterWerk",
   "package": "de.hitzler.wetterwerk",
-  "version": "4.5",
-  "versionCode": 36,
-  "url": "https://raw.githubusercontent.com/catcar727/wetterwerk-update/main/apk/wetterwerk-4.5-release.apk",
+  "version": "4.6",
+  "versionCode": 37,
+  "url": "https://raw.githubusercontent.com/catcar727/wetterwerk-update/main/apk/wetterwerk-4.6-release.apk",
   "size": 2266292,
-  "sha256": "c08fb6cfabffcd1afbdd43eb018d7358e1455eedcb9af886923ac88dbf5d7741",
+  "sha256": "f9669575bc96453803427728ef40a066eed9d29fb953372cab03a2df1e22f4c5",
   "date": "2026-12-01",
-  "notes": "WetterWerk 4.5\n- Wetter-Animation deutlich kräftiger und auf allen Telefonen aktiv\n- Vorhersage als Kacheln direkt unter der Temperatur"
+  "notes": "WetterWerk 4.6\n- Looks zum Auswählen: Elegant, Blumig, Bunt, Ausgeflippt, Ozean, Abendrot (Einstellungen > Darstellung > Look)"
 }
