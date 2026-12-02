@@ -1,11 +1,11 @@
 {
   "app": "WetterWerk",
   "package": "de.hitzler.wetterwerk",
-  "version": "5.4",
-  "versionCode": 45,
-  "url": "https://raw.githubusercontent.com/catcar727/wetterwerk-update/main/apk/wetterwerk-5.4-release.apk",
-  "size": 2815711,
-  "sha256": "4a29bc04de550c1d0f8a275d48ce3b098d04e427780b9fbec7de4fe95f1c9b52",
+  "version": "5.5",
+  "versionCode": 46,
+  "url": "https://raw.githubusercontent.com/catcar727/wetterwerk-update/main/apk/wetterwerk-5.5-release.apk",
+  "size": 2815786,
+  "sha256": "55efaca3143518591ffbb1874b16a6db2678cc8c1a83792d6cbcb5463487d90c",
   "date": "2026-12-02",
-  "notes": "WetterWerk 5.4\n- Eigene Looks jetzt direkt in den Themen"
+  "notes": "Neues Widget „Wetter & Uhr (schlicht)“ ohne Auto"
 }
