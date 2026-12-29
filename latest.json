@@ -1,11 +1,11 @@
 {
   "app": "WetterWerk",
   "package": "de.hitzler.wetterwerk",
-  "version": "5.5",
-  "versionCode": 46,
+  "version": "5.5.1",
+  "versionCode": 47,
   "url": "https://raw.githubusercontent.com/catcar727/wetterwerk-update/main/apk/wetterwerk-5.5-release.apk",
   "size": 2815786,
   "sha256": "55efaca3143518591ffbb1874b16a6db2678cc8c1a83792d6cbcb5463487d90c",
-  "date": "2026-12-02",
-  "notes": "Neues Widget „Wetter & Uhr (schlicht)“ ohne Auto"
+  "date": "2026-12-29",
+  "notes": "WetterWerk zieht um: Neue Versionen gibt es nur noch über Google Play. „Jetzt installieren“ musst du nicht antippen, das lädt nur 5.5 noch einmal.\n\n1. Schick Chris deine E-Mail-Adresse aus dem Play Store, per WhatsApp oder an challengerhellcat727@gmail.com. Einmal reicht für alle seine Apps.\n2. Chris schaltet dich frei und schickt dir den Link.\n3. Erst dann diese App löschen und WetterWerk über den Link neu installieren. Orte und Einstellungen gibst du danach neu ein."
 }
